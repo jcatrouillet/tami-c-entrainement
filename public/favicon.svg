@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#2f3720"/>
+  <path d="M32 10 L50 18 V32 C50 44 42 51 32 55 C22 51 14 44 14 32 V18 Z" fill="#a6b475"/>
+  <path d="M32 16 L44 21 V32 C44 41 38 47 32 50 C26 47 20 41 20 32 V21 Z" fill="#2f3720"/>
+  <text x="32" y="39" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#e3e8d2" text-anchor="middle">TC</text>
+</svg>

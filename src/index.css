@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-ink-900 text-sand-50 antialiased;
+  background-image:
+    radial-gradient(1200px 600px at 80% -10%, rgba(106, 125, 59, 0.18), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgba(169, 143, 79, 0.12), transparent 55%);
+  background-attachment: fixed;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-olive-900/70 bg-ink-800/70 shadow-card backdrop-blur;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-3 font-semibold transition
+           active:scale-[0.98] disabled:opacity-40 disabled:active:scale-100 select-none;
+  }
+  .btn-primary {
+    @apply btn bg-olive-500 text-white hover:bg-olive-400 shadow-card;
+  }
+  .btn-ghost {
+    @apply btn border border-olive-800 bg-transparent text-sand-100 hover:bg-olive-900/40;
+  }
+  .btn-amber {
+    @apply btn bg-khaki-500 text-ink-950 hover:bg-khaki-400;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold;
+  }
+}
+
+/* Empêche la sélection accidentelle pendant les épreuves chronométrées */
+.no-select {
+  -webkit-user-select: none;
+  user-select: none;
+}
